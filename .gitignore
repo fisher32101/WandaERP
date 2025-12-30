@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 项目特定
+加工结果/
+原始文件/
+原始文件*/
+build/
+dist/
+history/
+*.log
+
+# Excel 临时文件
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
